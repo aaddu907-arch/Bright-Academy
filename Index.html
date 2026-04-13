@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Academy | Excellence in Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+        }
+
+        .gold {
+            color: #facc15;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #facc15;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .feature-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(250, 204, 21, 0.15);
+        }
+
+        .apply-btn {
+            background: linear-gradient(90deg, #facc15, #fef08c);
+            box-shadow: 0 10px 15px -3px rgba(250, 204, 21, 0.3);
+        }
+        
+        .apply-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px -5px rgba(250, 204, 21, 0.4);
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #facc15, transparent);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+
+    <!-- Top Bar -->
+    <div class="bg-slate-900 py-2 text-center text-xs tracking-widest text-amber-400 border-b border-slate-800">
+        ADMISSIONS OPEN FOR ACADEMIC YEAR 2026-27 • LIMITED SEATS
+    </div>
+
+    <!-- Navbar -->
+    <nav class="bg-slate-950 border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-8 py-6 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-gradient-to-br from-amber-300 to-yellow-500 rounded-2xl flex items-center justify-center text-3xl font-bold text-slate-950 shadow-inner">BA</div>
+                <div>
+                    <h1 class="text-4xl font-bold tracking-tighter heading-font text-white">BRIGHT ACADEMY</h1>
+                    <p class="text-amber-400 text-xs tracking-[3px] font-medium -mt-1">EXCELLENCE IN EDUCATION</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-10 text-sm font-medium">
+                <a href="#subjects" class="nav-link text-white hover:text-amber-300">Subjects</a>
+                <a href="#foundation" class="nav-link text-white hover:text-amber-300">Foundation</a>
+                <a href="#features" class="nav-link text-white hover:text-amber-300">Features</a>
+                <a href="#exposure" class="nav-link text-white hover:text-amber-300">Exposure</a>
+                <a href="#contact" class="nav-link text-white hover:text-amber-300">Contact</a>
+            </div>
+
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5tDQ29rOeSYWGNBx1uFy6gY4nMGfOK6YdY-7S3u6Da8lA4A/viewform?usp=dialog" 
+               target="_blank"
+               class="apply-btn px-9 py-4 rounded-2xl font-semibold text-slate-950 flex items-center gap-3 text-sm uppercase tracking-widest">
+                <i class="fa-solid fa-file-pen"></i>
+                APPLY NOW
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section - New Elegant Design -->
+    <header class="hero-bg py-28 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(at_center,#facc1530_0%,transparent_70%)]"></div>
+        
+        <div class="max-w-7xl mx-auto px-8 relative">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 bg-slate-900/70 backdrop-blur-sm border border-amber-400/30 px-6 py-3 rounded-3xl mb-8">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span class="text-sm font-medium">Safder Nagar, Hyderabad</span>
+                </div>
+
+                <h1 class="text-6xl md:text-7xl font-bold heading-font leading-none text-white mb-6">
+                    Nurturing Young Minds<br>for a Brighter Tomorrow
+                </h1>
+                
+                <p class="text-2xl text-slate-300 mb-10">
+                    Classes 4th to 10th • JEE &amp; NEET Foundation
+                </p>
+
+                <div class="flex flex-wrap gap-6">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5tDQ29rOeSYWGNBx1uFy6gY4nMGfOK6YdY-7S3u6Da8lA4A/viewform?usp=dialog" 
+                       target="_blank"
+                       class="apply-btn inline-flex items-center justify-center gap-4 px-12 py-6 rounded-3xl text-xl font-semibold text-slate-950">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        APPLY NOW
+                    </a>
+                    
+                    <a href="#contact" 
+                       class="inline-flex items-center justify-center gap-3 border border-slate-400 hover:border-amber-400 px-8 py-6 rounded-3xl text-lg font-medium">
+                        <i class="fa-solid fa-phone"></i>
+                        Call Us
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Element -->
+        <div class="hidden lg:block absolute bottom-10 right-12 text-[180px] font-black text-amber-400/5 heading-font select-none">BA</div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-8 py-20">
+
+        <!-- Subjects Section -->
+        <div id="subjects" class="mb-24">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <span class="text-amber-400 text-sm uppercase tracking-widest font-medium">Curriculum</span>
+                    <h2 class="text-4xl font-semibold heading-font text-white">Subjects Offered</h2>
+                </div>
+                <div class="h-px w-32 bg-gradient-to-r from-amber-400 to-transparent"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div class="feature-card bg-slate-900 border border-slate-700 hover:border-amber-400 rounded-3xl p-8 text-center">
+                    <div class="text-5xl mb-6">🔬</div>
+                    <h3 class="font-semibold text-xl">Science</h3>
+                </div>
+                <div class="feature-card bg-slate-900 border border-slate-700 hover:border-amber-400 rounded-3xl p-8 text-center">
+                    <div class="text-5xl mb-6">📐</div>
+                    <h3 class="font-semibold text-xl">Mathematics</h3>
+                </div>
+                <div class="feature-card bg-slate-900 border border-slate-700 hover:border-amber-400 rounded-3xl p-8 text-center">
+                    <div class="text-5xl mb-6">📝</div>
+                    <h3 class="font-semibold text-xl">English</h3>
+                </div>
+                <div class="feature-card bg-slate-900 border border-slate-700 hover:border-amber-400 rounded-3xl p-8 text-center">
+                    <div class="text-5xl mb-6">🕌</div>
+                    <h3 class="font-semibold text-xl">Arabic</h3>
+                </div>
+                <div class="feature-card bg-slate-900 border border-slate-700 hover:border-amber-400 rounded-3xl p-8 text-center">
+                    <div class="text-5xl mb-6">📖</div>
+                    <h3 class="font-semibold text-xl">Deeniyat</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-divider my-20"></div>
+
+        <!-- Foundation Batch -->
+        <div id="foundation" class="grid md:grid-cols-12 gap-12 items-center mb-24">
+            <div class="md:col-span-5">
+                <h2 class="text-4xl font-semibold heading-font mb-6">Foundation Batch</h2>
+                <h3 class="text-3xl gold font-medium mb-8">JEE / NEET Preparation</h3>
+                <p class="text-lg text-slate-300 leading-relaxed">
+                    Building a rock-solid foundation for future success. 
+                    Our early preparation program ensures students develop conceptual clarity and competitive edge.
+                </p>
+                
+                <div class="mt-10 flex gap-6">
+                    <div class="bg-slate-900 border border-amber-400/20 rounded-2xl p-6 flex-1">
+                        <i class="fa-solid fa-calendar-days text-4xl gold mb-4"></i>
+                        <p class="font-semibold">Yearly Batch</p>
+                        <p class="text-sm text-slate-400">Full academic session</p>
+                    </div>
+                    <div class="bg-slate-900 border border-amber-400/20 rounded-2xl p-6 flex-1">
+                        <i class="fa-solid fa-sun text-4xl gold mb-4"></i>
+                        <p class="font-semibold">Summer Batch</p>
+                        <p class="text-sm text-slate-400">Intensive program</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-7 bg-slate-900 rounded-3xl p-10 border border-slate-700">
+                <div class="text-amber-400 text-sm uppercase tracking-widest mb-4">Strong Base for Future Toppers</div>
+                <p class="text-2xl leading-tight">
+                    Early Start • Holistic Development • 
+                    Career-Oriented Learning
+                </p>
+            </div>
+        </div>
+
+        <!-- Special Features -->
+        <div id="features" class="mb-24">
+            <div class="text-center mb-12">
+                <span class="px-5 py-2 bg-slate-900 text-amber-400 text-sm rounded-full">Why Choose Us</span>
+                <h2 class="text-4xl font-semibold heading-font mt-4">Special Features</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="feature-card bg-slate-900 rounded-3xl p-8 border border-slate-700">
+                    <i class="fa-solid fa-file-lines text-4xl gold mb-6"></i>
+                    <h4 class="text-xl font-semibold mb-2">Weekly Tests</h4>
+                    <p class="text-slate-400">Regular evaluations to track progress</p>
+                </div>
+                <div class="feature-card bg-slate-900 rounded-3xl p-8 border border-slate-700">
+                    <i class="fa-solid fa-chart-simple text-4xl gold mb-6"></i>
+                    <h4 class="text-xl font-semibold mb-2">Daily Exam Analysis</h4>
+                    <p class="text-slate-400">In-depth performance review</p>
+                </div>
+                <div class="feature-card bg-slate-900 rounded-3xl p-8 border border-slate-700">
+                    <i class="fa-solid fa-brain text-4xl gold mb-6"></i>
+                    <h4 class="text-xl font-semibold mb-2">Concept-Based Learning</h4>
+                    <p class="text-slate-400">Focus on understanding, not memorization</p>
+                </div>
+                <div class="feature-card bg-slate-900 rounded-3xl p-8 border border-slate-700">
+                    <i class="fa-solid fa-comments text-4xl gold mb-6"></i>
+                    <h4 class="text-xl font-semibold mb-2">Doubt Clearing Sessions</h4>
+                    <p class="text-slate-400">One-on-one guidance when needed</p>
+                </div>
+                <div class="feature-card bg-slate-900 rounded-3xl p-8 border border-slate-700">
+                    <i class="fa-solid fa-chalkboard-user text-4xl gold mb-6"></i>
+                    <h4 class="text-xl font-semibold mb-2">Smart Classrooms</h4>
+                    <p class="text-slate-400">Modern infrastructure for better learning</p>
+                </div>
+                <div class="feature-card bg-slate-900 rounded-3xl p-8 border border-slate-700">
+                    <i class="fa-solid fa-handshake text-4xl gold mb-6"></i>
+                    <h4 class="text-xl font-semibold mb-2">Regular PTMs</h4>
+                    <p class="text-slate-400">Parent-Teacher collaboration</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Medical Exposure -->
+        <div id="exposure" class="bg-slate-900 border border-amber-400/20 rounded-3xl p-12 md:p-16 flex flex-col md:flex-row gap-10 items-center">
+            <div class="flex-1">
+                <i class="fa-solid fa-stethoscope text-7xl gold mb-6"></i>
+                <h2 class="text-4xl font-semibold heading-font">Medical Exposure Program</h2>
+            </div>
+            <div class="flex-1 text-lg">
+                <div class="flex gap-5 items-start">
+                    <span class="text-4xl mt-1">✔</span>
+                    <div>
+                        <p class="font-medium">Visit from Medical Students within 15 days</p>
+                        <p class="text-slate-400 mt-2">Real-world guidance and inspiration for future doctors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Big CTA -->
+        <div class="mt-24 text-center bg-gradient-to-br from-slate-900 to-slate-800 border border-amber-400/30 rounded-3xl py-20 px-10">
+            <h2 class="text-5xl font-semibold heading-font mb-6">Admissions Open</h2>
+            <p class="text-2xl text-slate-300 mb-10 max-w-md mx-auto">Limited seats available. Secure your child’s future today.</p>
+            
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5tDQ29rOeSYWGNBx1uFy6gY4nMGfOK6YdY-7S3u6Da8lA4A/viewform?usp=dialog" 
+               target="_blank"
+               class="apply-btn inline-flex items-center gap-5 px-16 py-7 rounded-3xl text-2xl font-semibold text-slate-950">
+                <i class="fa-solid fa-arrow-right"></i>
+                APPLY NOW
+            </a>
+        </div>
+
+        <!-- Contact -->
+        <div id="contact" class="mt-24 grid md:grid-cols-3 gap-8">
+            <div class="md:col-span-2 bg-slate-900 rounded-3xl p-10">
+                <h3 class="text-amber-400 uppercase text-sm tracking-widest mb-4">Get in Touch</h3>
+                <div class="flex flex-col gap-6 text-3xl">
+                    <a href="tel:9010592478" class="hover:text-amber-400 flex items-center gap-5">
+                        <i class="fa-solid fa-phone w-8"></i>
+                        90105 92478
+                    </a>
+                    <a href="tel:9146490781" class="hover:text-amber-400 flex items-center gap-5">
+                        <i class="fa-solid fa-phone w-8"></i>
+                        91464 90781
+                    </a>
+                </div>
+            </div>
+            
+            <div class="bg-slate-900 rounded-3xl p-10">
+                <h3 class="text-amber-400 uppercase text-sm tracking-widest mb-4">Our Location</h3>
+                <p class="text-xl leading-relaxed">
+                    Safdar Nagar,<br>
+                    Borabanda Area,<br>
+                    Hyderabad, Telangana
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-8 text-center">
+            <p class="text-slate-500">© 2026 Bright Academy • Excellence in Education</p>
+            <p class="text-amber-400 text-sm mt-2">Empowering students with knowledge, values and ambition</p>
+        </div>
+    </footer>
+
+</body>
+</html>
